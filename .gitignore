@@ -1,0 +1,11 @@
+# Data files
+data/
+*.csv
+*.zip
+
+# Exported charts (already visible inside the notebook)
+figures/
+
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
